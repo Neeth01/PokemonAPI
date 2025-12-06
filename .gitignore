@@ -1,0 +1,67 @@
+# ==================================================
+# Root
+# ==================================================
+node_modules/
+vendor/
+
+# Environment / secrets
+.env
+.env.*
+
+# Dependency / lock artefacts
+pnpm-lock.yaml
+yarn.lock
+
+# Build output (frontend & backend)
+dist/
+build/
+.vite/
+public/build/
+
+# Tool caches
+.cache/
+.temp/
+.tmp/
+.eslintcache
+.tsbuildinfo
+tsconfig.tsbuildinfo
+
+# Local data / databases
+db.json
+db-backup.json
+var/
+
+# Logs
+*.log
+logs/
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# IDE / OS
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.code-workspace
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+__MACOSX/
+
+# Coverage / test artefacts
+coverage/
+*.lcov
+playwright-report/
+test-results/
+reports/
+
+# Archives
+*.tgz
+*.zip
+*.tar.gz
